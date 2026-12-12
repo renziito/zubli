@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11T01:33:45.816774+00:00",
+  "checked_at": "2026-12-12T01:31:02.003679+00:00",
   "sources": {
     "internet_archive": {
       "available": true,
@@ -14,8 +14,8 @@
       "http_status": 200
     },
     "peertube_tilvids": {
-      "available": true,
-      "http_status": 200
+      "available": false,
+      "error": "HTTPSConnectionPool(host='tilvids.com', port=443): Read timed out. (read timeout=20)"
     },
     "peertube_tv": {
       "available": true,
