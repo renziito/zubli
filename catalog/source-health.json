@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-01T16:41:38.295335+00:00",
+  "checked_at": "2027-01-02T15:19:38.373116+00:00",
   "sources": {
     "internet_archive": {
       "available": true,
@@ -10,8 +10,8 @@
       "http_status": 200
     },
     "peertube_diode": {
-      "available": true,
-      "http_status": 200
+      "available": false,
+      "http_status": 403
     },
     "peertube_tilvids": {
       "available": true,
